@@ -1,0 +1,4 @@
+body{font-family:Arial;display:flex;align-items:center;justify-content:center;height:100vh;background:#f3f3f3}
+.card{background:#fff;padding:24px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08);text-align:center}
+#count{font-size:48px;margin:12px 0}
+.buttons button{font-size:18px;padding:8px 16px;margin:0 6px}
